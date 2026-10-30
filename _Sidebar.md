@@ -1,4 +1,3 @@
 * [[Home]]
-* [[Tutorials]]
-  * [[Tutorials/Getting-Started|Getting Started]]
-  * [[Tutorials/Advanced|Advanced Guide]]
+* [[Azure DevOps Migration]]
+  * [[Azure DevOps Migration/Migrating Repository from Azure DevOps to GitHub]]
