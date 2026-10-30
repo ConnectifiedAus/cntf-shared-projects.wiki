@@ -1,1 +1,1 @@
-This is the shard documentation for all
+This is the shared documentation for all
