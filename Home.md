@@ -5,3 +5,4 @@ This is the shared documentation for all
 * [[Azure DevOps Migration]]
   * [[Migrating Repository from Azure DevOps to GitHub]]
 * [[Maximizing GitHub Copilot AI Credits]] – how to save and get the most out of GitHub Copilot AI credits (models, agents, customization, context, free/unlimited features)
+* [[Best Practices for Writing Copilot Prompts]] – how to write clear, well-scoped prompts that get good results first time

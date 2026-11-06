@@ -73,7 +73,7 @@ Cached input tokens are billed at roughly **10% of normal input price**. In agen
 These actions **invalidate the cache** and make the next request re-bill the full context:
 
 - ❌ **Switching models mid-session** — pick one model (or Auto/Fusion) and stick to it.
-- ❌ **Changing reasoning level, context size, or enabled tools/MCP servers mid-session** — set these *before* you start.
+- ❌ **Changing reasoning level, context size, or enabled tools mid-session** — set these *before* you start.
 - ❌ **Resuming an old session** — caches expire after inactivity (~1 hour for most models, ~24 hours for OpenAI). Start a fresh session or `/compact` first.
 
 ---
@@ -145,7 +145,7 @@ Everything Copilot sees is billed as input tokens: open tabs, attached files, th
 - **New topic → new chat.** Long threads carry their whole history into every request. (CLI: `/new` or `/clear`.)
 - **Compact long sessions** you want to keep going: `/compact` in CLI (optionally `/compact focus on the auth module`). Check usage with `/context`.
 - **Attach only what's needed** — use `#file` / `#selection` for specific files rather than `#codebase` when you already know where the problem is. Close unrelated editor tabs.
-- **Limit tools / MCP servers.** Every enabled tool adds its definition to every request. Enable only the toolsets you need (e.g. specific GitHub MCP toolsets rather than all).
+- **Limit tools.** Every enabled tool adds its definition to every request. Enable only the tools you need.
 - **Don't paste huge logs** — paste the relevant error and a few lines around it.
 
 ---
@@ -165,6 +165,8 @@ A vague prompt leads to exploration, wrong guesses and retries — all paid. A g
    being redirected to /login. Make the handler catch TokenExpiredError and redirect.
    Add a unit test in login.test.ts. Don't change other files.
 ```
+
+> 📖 See [[Best Practices for Writing Copilot Prompts]] for a full guide.
 
 ---
 
@@ -186,7 +188,7 @@ A vague prompt leads to exploration, wrong guesses and retries — all paid. A g
 - [ ] **Plan** with a reasoning model, **implement** with a cheaper one in a fresh session.
 - [ ] Run **subagents on cheap models**.
 - [ ] Keep `copilot-instructions.md` **short, specific and up to date**.
-- [ ] Enable **only the tools / MCP servers you need**.
+- [ ] Enable **only the tools you need**.
 - [ ] Write prompts with a **clear task, context and stopping condition**.
 - [ ] Set **session limits** and **budgets**.
 
