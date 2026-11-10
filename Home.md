@@ -3,6 +3,7 @@ This is the shared documentation for all
 ## Contents
 
 * [[Setting Up GitHub Copilot]] - first-time setup for VS Code and Visual Studio, including sign-in, verification, and troubleshooting
+* [[GitHub Copilot Features and Models]] - enabled features, restrictions, model selection, and organisation policies
 * [[Azure DevOps Migration]]
   * [[Migrating Repository from Azure DevOps to GitHub]]
 * [[Maximizing GitHub Copilot AI Credits]] – how to save and get the most out of GitHub Copilot AI credits (models, agents, customization, context, free/unlimited features)

@@ -1,5 +1,6 @@
 * [[Home - Connectified]]
 * [[Setting Up GitHub Copilot]]
+* [[GitHub Copilot Features and Models]]
 * [[Azure DevOps Migration]]
   * [[Migrating Repository from Azure DevOps to GitHub]]
 * [[Maximizing GitHub Copilot AI Credits]]
