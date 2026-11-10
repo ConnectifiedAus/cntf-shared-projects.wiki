@@ -8,11 +8,10 @@ Visual Studio Code (VS Code) and Visual Studio are different applications. Follo
 
 ## Before You Start
 
-1. Sign in to [GitHub](https://github.com) with the account you use for ConnectifiedAus work. Accept any pending organisation invitation and complete single sign-on (SSO) if prompted.
+1. Sign in to [GitHub](https://github.com) with the account you use for ConnectifiedAus.
 2. Open your [Copilot settings](https://github.com/settings/copilot) to check whether that account has Copilot access. Organisation membership alone does not grant a Copilot licence.
-3. If you need an organisation-provided licence, raise a **Request** in [Project DevOps Requests](https://github.com/orgs/ConnectifiedAus/projects/5). Include your GitHub username and ask for GitHub Copilot access. Wait for confirmation before proceeding with work projects.
-4. Install or update your chosen editor using the steps below. Installing software may require IT assistance on a managed device.
-5. Make sure your device can access GitHub and Copilot services through the company network or VPN.
+3. Install or update your chosen editor using the steps below.
+4. Make sure your device can access GitHub and Copilot services through the company network or VPN.
 
 **Use the account assigned your organisation licence.** A Microsoft account used to sign in to Windows or Visual Studio is not a substitute for the GitHub account with Copilot access. Do not purchase a personal subscription, start a trial, or use a personal Copilot Free plan for work as a workaround for missing organisation access; ask the team first.
 
