@@ -1,6 +1,6 @@
 # Setting Up GitHub Copilot
 
-This guide helps ConnectifiedAus developers set up GitHub Copilot, sign in with the correct account, and check that code suggestions and chat work. No previous Copilot experience is required.
+This guide helps developers set up GitHub Copilot, sign in with the correct account, and check that code suggestions and chat work. No previous Copilot experience is required.
 
 **Choose your editor:** [Visual Studio Code](#set-up-visual-studio-code) | [Visual Studio](#set-up-visual-studio-for-windows)
 
