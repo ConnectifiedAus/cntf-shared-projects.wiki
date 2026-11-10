@@ -19,9 +19,9 @@ You do not need an API key for this setup. Available models and features depend 
 
 ## Set Up Visual Studio Code
 
-### 1. Install or Update VS Code
+### 1. Install VS Code
 
-1. Download the current stable release from [Visual Studio Code](https://code.visualstudio.com/download), or use your company's approved software installation process.
+1. Download the current stable release from [Visual Studio Code](https://code.visualstudio.com/download)
 2. Install and open **Visual Studio Code**.
 3. If it is already installed on Windows, select **Help > Check for Updates** and restart if prompted. On macOS, use **Code > Check for Updates**.
 
@@ -29,7 +29,7 @@ The keyboard shortcuts below are for Windows. On macOS, open the Command Palette
 
 ### 2. Enable Copilot and Sign In
 
-1. Find the **Copilot** icon in the status bar at the bottom of VS Code. Hover over it and select **Use AI Features**. Depending on your version and sign-in state, you may see **Set up Copilot** or **Sign in to use Copilot** instead.
+1. Find the **Copilot** icon in the status bar at the bottom of VS Code. Click Sign in to use GitHub Copilot
 2. Choose the **GitHub** sign-in option and follow the browser prompts. For ConnectifiedAus on github.com, use your GitHub.com account, not the GHE.com option.
 3. Check the username shown in the browser before authorising. It must match the account assigned your organisation licence.
 4. Approve the requested sign-in permissions and allow the browser to reopen VS Code if asked.
