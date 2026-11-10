@@ -2,7 +2,7 @@
 
 A practical guide to writing prompts that get the right result **first time** — fewer retries, less back-and-forth, and fewer AI credits spent.
 
-> Related: [[Maximizing GitHub Copilot AI Credits]]
+> Related: [[Setting Up GitHub Copilot]] | [[GitHub Copilot Features and Models]] | [[Maximizing GitHub Copilot AI Credits]]
 
 ---
 

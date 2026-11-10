@@ -2,6 +2,8 @@
 
 A practical guide to getting the most out of GitHub Copilot while spending as few **GitHub AI Credits** as possible — covering what's free/unlimited, model choice, agents, customization, and context management.
 
+> Related: [[Setting Up GitHub Copilot]] | [[GitHub Copilot Features and Models]] | [[Best Practices for Writing Copilot Prompts]]
+
 ---
 
 ## 1. How Copilot billing works
