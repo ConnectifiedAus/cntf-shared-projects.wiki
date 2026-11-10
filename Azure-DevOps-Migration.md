@@ -1,4 +1,4 @@
-﻿This page covers the plan and timeline for moving from Azure DevOps (`scsi-devops`) to GitHub (`ConnectifiedAus`). To update a local clone after its repository moves, see [[Migrating Repository from Azure DevOps to GitHub]].
+﻿This page covers the plan and timeline for moving from Azure DevOps to GitHub (`ConnectifiedAus`). To update a local clone after its repository moves, see [[Migrating Repository from Azure DevOps to GitHub]].
 
 ## Timeline
 
