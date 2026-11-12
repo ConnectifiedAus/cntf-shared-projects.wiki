@@ -1,4 +1,5 @@
 * [[Home - Connectified]]
+* [[Viewing Azure Container Apps Logs in the Portal]]
 * [[Setting Up GitHub Copilot]]
 * [[GitHub Copilot Features and Models]]
 * [[Azure DevOps Migration]]

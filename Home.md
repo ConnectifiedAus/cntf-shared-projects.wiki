@@ -2,6 +2,7 @@ This is the shared documentation for all
 
 ## Contents
 
+* [[Viewing Azure Container Apps Logs in the Portal]] - view live console and system logs or query stored logs to debug errors
 * [[Setting Up GitHub Copilot]] - first-time setup for VS Code and Visual Studio, including sign-in, verification, and troubleshooting
 * [[GitHub Copilot Features and Models]] - enabled features, restrictions, model selection, and organisation policies
 * [[Azure DevOps Migration]]
